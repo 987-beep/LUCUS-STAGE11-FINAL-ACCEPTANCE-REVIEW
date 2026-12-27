@@ -20,4 +20,5 @@
 | Live External Provider OAuth | GitHub, Google, M365, Discord, Brave | No live user credentials | `NOT TESTED` |
 | Backup, Restore & Rollback | `tests/core/test_stage10_productization.py` | WAL backup, SHA256, schema-999, rollback | `PASS` |
 | Security & Diagnostics Redaction | `test_local_only_guard.py`, `test_stage10_productization.py` | All fake secrets redacted before export | `PASS` |
-| Performance & Sustained Stability | Host benchmark (`i3-6100T`, `16 GB` RAM) | Boot `721.43 ms`, RSS `+4.3 MB`, `6.01 GB` free | `PASS` |
+| Performance Smoke Benchmark (2.0s window) | Host benchmark (`i3-6100T`, `16 GB` RAM) | Boot `721.43 ms`, RSS `+4.3 MB`, `6.01 GB` free | `PASS` |
+| Long-Duration Sustained Stability | Extended soak test (>2.0s) | Not executed in Stage 11 | `NOT TESTED` |

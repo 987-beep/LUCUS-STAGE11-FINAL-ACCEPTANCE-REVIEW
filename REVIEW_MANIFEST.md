@@ -2,11 +2,12 @@
 
 - **Source Branch:** `stage3/local-only-security`
 - **Source HEAD:** `4981b5108a8a2f6cc20c6aedbf74cccfc0a1eb87`
-- **Snapshot Created (UTC):** `2026-12-27T06:52:06.084590+00:00`
-- **Published Source Files (from working tree):** `2381` (+ 9 top-level review docs)
-- **Excluded Entries:** `50`
+- **Snapshot Updated (UTC):** `2026-12-27T07:05:21.443861+00:00`
+- **Total Published Files:** `2376` (including `REVIEW_MANIFEST.md`)
+- **SHA-256 Checksum Count:** `2375` (`REVIEW_MANIFEST.md` is excluded from its own checksum table to avoid self-referential circularity; all other `2375` files are checksummed)
+- **Missing Rust Modules:** `0`
 
-## SHA-256 Checksums (Published Source Snapshot)
+## SHA-256 Checksums
 
 | File | SHA-256 |
 |---|---|
@@ -16,36 +17,26 @@
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | `035c03cadc3964b248696cf2dc4be7cedf6a2d62f8c17fdc47e685d0f24ac19b` |
 | `.github/ISSUE_TEMPLATE/new_eval.yml` | `aa109b3e4115d76da7b877368b6dc6b09d8efd4ca98eeaa043c807f11cfa9392` |
 | `.github/ISSUE_TEMPLATE/pearl_model_validation.yml` | `56dda073633a70135abd7e41e06a49ec89ccb6f41181d37d3ad0b70f03bbfecd` |
-| `.github/clone-stats/badge.json` | `246fb55d77f1963d17402dc7633df7856ff22dd09bed7c2cabc0cf1f8f947d20` |
-| `.github/clone-stats/clone-data.json` | `5889a5039ed70a52cababcf76b03b415f51a262a290af0c086bfb70f01766f74` |
-| `.github/dependabot.yml` | `069a8b7a93ef6df4124aafde4c9e5c35905f4aed64276986612ff5b412b7ace4` |
 | `.github/pull_request_template.md` | `dc172107225812a56da0f83a5e4735e827b1cf57668af8088bdaa93c696c0b88` |
 | `.github/security/README.md` | `e87be328e68884f82867af8ad7089e530bde7133badd58f7a68f9d79fcec7650` |
 | `.github/security/advisory-exceptions.json` | `942c72c0db616c3dfd6213dece7f84392ab60846bc7518ab57e10a992c90009f` |
 | `.github/security/required-checks.json` | `84b4172fccabbdef4c2e333017d0d300d6a14a52da78812f15942f0fd6a9cc27` |
-| `.github/workflows/autotag.yml` | `4a25cf0fb36212301fcd82ade58da22bbcf9976c83c914ae0264754c1536a92a` |
-| `.github/workflows/bash-tests.yml` | `8ceffb6c235dd7f2a1919d0a4c97b00b89344b5c1d893c9425c843696d4bb78f` |
-| `.github/workflows/ci.yml` | `2d0c73b5fdf7978241aa0665987493aaf562ee0f7b6b2ca5be73712aba36d808` |
-| `.github/workflows/claude-issues.yml` | `38b58d37b90d8834c4f0172830b55614eb8595d4c5e2968a8f47ceab018ee528` |
-| `.github/workflows/claude-review.yml` | `6d1c9c6324dfeab73b099db83ef8da8dabf675029f7bb4f506d29d4588daf785` |
-| `.github/workflows/desktop.yml` | `754f206e3f1ba4a336e96db3e47372adf51a012f1f3d8707cf0befdee31b1064` |
-| `.github/workflows/docker-validation.yml` | `a6dabd76740d14dc3d00fc13332b00896487f75cf9616db54e7f6adbcfcdb165` |
-| `.github/workflows/docs.yml` | `9c50e4bdb52a406a8ac34259a0030de2620329607be8f9aa064b51f621792dd4` |
-| `.github/workflows/frontend.yml` | `96793c8bc1deecf3cea6a0ba323b05f60ec97d184d0f1aa8b249c4dde81e42d8` |
-| `.github/workflows/installer-integration.yml` | `37f97d1d394a40443f47a85bbf4c9b4740c3e488c12f2310c7d285c8a4925ba7` |
-| `.github/workflows/pypi-publish.yml` | `170d4fbef8a218ee035f10ff3f8f45a503729b6249bfb48d1f400d3da73c9f90` |
-| `.github/workflows/security-sast.yml` | `fe67e6cd8e1f0928bad4e9ca4869d06040143bda36426e894b3f49f77c873bb5` |
-| `.github/workflows/take-assign.yml` | `b4c4edbde34a2f773ecf07779d1fd84f462c40478dce38588c6ced6b559ddde3` |
-| `.github/workflows/track-clones.yml` | `72d9b7ab926b56580bdcb76262fa41e53ba56eebe6f44e4fb584064aeff3656b` |
 | `.gitignore` | `34ddd631123f29efd3cbb678a8faf4e586d7c82808fa59ba9a5ce0472f3a0e59` |
 | `.pre-commit-config.yaml` | `f33912e85be41b7351be6c5339c8608a0d7a2c1b22a1337f7bae675147aa4fe7` |
 | `CHANGELOG.md` | `c93d8e1d6a92e407314332c6c121561e3d5575d67cac7bc6a6dd789761c9b388` |
 | `CODE_OF_CONDUCT.md` | `adc92fdf8532ba19c0d4d80e06ac446acf2b15b9c7d8b58c3a331d9dfc70f560` |
 | `CONTRIBUTING.md` | `e66d31c92af06422be7675346bab491affbf14965c543b6fb2d84aa740875aa4` |
+| `KNOWN_LIMITATIONS.md` | `851f9ac09e92317c94c722cbccf63a90e4f40aa13e1ac36027d958f0fa93390c` |
 | `LICENSE` | `ac617ecddb7ffeb27a239c6c9c8145212306baa90e23ee694849bf3cefb10743` |
 | `Makefile` | `45656245be14117901d0f0a7b97a548bd53ce7ebe5578b6d5045204d92581fde` |
-| `README.md` | `5ff01e40bd2769a7bb64cf45d60eca12580f6c102eb9de4c610d369beca548eb` |
+| `PUBLICATION_EXCLUSIONS.md` | `a853e0ceb546ff677f3795a5ac98438feae8e4678f197ee904bfb73dca694142` |
+| `README.md` | `51178621bb175ff1e861e3ba2cc64a31e18a49ea63b852120c50fcff7c24522b` |
 | `REVIEW.md` | `1431244007d3b43b1afc5083fd5f03379f133d2b536b4d235422acd84429803c` |
+| `REVIEW_SOURCE_STATE.md` | `4c2867ea1ace849eacf21ad711fef33310a4965607cc5889ed89df2cd3d592ba` |
+| `STAGE_11_FINAL_ACCEPTANCE_REPORT.md` | `3f62e86b72d41f42367e042559be5513b96a0c4e2f9b2798466d4779db19312c` |
+| `STAGE_11_RELEASE_VALIDATION.md` | `6b1b4f3fea6a1218f145c69bea2614bf96930049fa4581f4237e4393d553c6f8` |
+| `STAGE_11_SECURITY_AUDIT.md` | `93310c80180591ec47a9578a7720276b7b7a459c4a847e6900bacdc99cabd67c` |
+| `STAGE_11_TEST_EVIDENCE.md` | `ab08f0c5bd2abf54ba015a8b05861a9d5e7afc02e74daf4f1eac7f98054ddf77` |
 | `assets/OpenJarvis_Circular_Logo.png` | `0433841b638d20db7bf0d82a7c8b25544e0555a47e8ff1ad9d882932fa6c41df` |
 | `assets/OpenJarvis_Horizontal_Logo.png` | `d8a8390966e1aaa65e6079d853afa9b12f62c8eca377cdb094ef02117a055770` |
 | `assets/openjarvis-slack-icon.jpg` | `7810472345c63bfc8f33f807d34551952e7c8cfee629b22df5dc9739a75e6c26` |
@@ -114,7 +105,7 @@
 | `docs/LUCUS_STAGE_10_4_IMPLEMENTATION_REPORT.md` | `fb7b8da8751674536573aad1d419ad2c2824a553650ff9791db2edd670949a45` |
 | `docs/LUCUS_STAGE_10_ARCHITECTURE_AND_ROADMAP.md` | `5bc8c14933347c9ae402eae2f8f4ce105761f5e79ed2af50723b84387ff23a43` |
 | `docs/LUCUS_STAGE_10_FINAL_COMPLETION_REPORT.md` | `08e53d448342f2ad3a4f3d70e48648879b5597ac6990ea2185b71d9573580eb5` |
-| `docs/LUCUS_STAGE_11_10_PERFORMANCE_REPORT.md` | `6bc0f91c01f90ea0858dab9b1708022a356eadf5374b465890be5ae04c4e76e8` |
+| `docs/LUCUS_STAGE_11_10_PERFORMANCE_REPORT.md` | `d3e72e0c7fb45faf2edbb04c9eb436bb64713aca9324fe6fd7efccc933d59e70` |
 | `docs/LUCUS_STAGE_11_1_RUNTIME_BASELINE.md` | `b25794bfee206bd19d0ac4eb1c7d565229c4f8049f590cf1e1f3c413437d70e8` |
 | `docs/LUCUS_STAGE_11_2_NATIVE_RUNTIME_REPORT.md` | `d5a3a4f850d9be299d347f74963d06e8b4a7b64b43e305beb3c3559fd82e958d` |
 | `docs/LUCUS_STAGE_11_3_FRONTEND_ACCEPTANCE_REPORT.md` | `c221a02364cdf3fd5ead30ae6c5a9d769414fed55eedd9d2d26ff62b89272451` |
@@ -229,6 +220,7 @@
 | `docs/user-guide/python-sdk.md` | `bba99dea7ba50f34309fe92de9fb38b63f094526114f7f891d0fb199a94d3950` |
 | `docs/user-guide/scheduled-monitor.md` | `a0dc15d6fd44f9e97983e5732152bd5720d90c5814d90af5c9aa6e6075c3e628` |
 | `docs/user-guide/scheduler.md` | `017a56f290c1def2a2f2102148f7e1caf9f3faf1997d2a119d23d73a114a7874` |
+| `docs/user-guide/security.md` | `70d3287759845e76a04a89116e2ba8408989663d4b8d5aa2ec07c11511520686` |
 | `docs/user-guide/skills.md` | `cc372466e187b6d8fabc0420dcbd75ab622ab320288df2db924836a04e138d7c` |
 | `docs/user-guide/system-access.md` | `3e0bb7b9681a3fcb96d89313111b46c97b457764f5842de156409d6500041577` |
 | `docs/user-guide/telemetry.md` | `b6957380f5c4b0889d633265f7cffc2d24af961c6e03063b3524bae05edc77d1` |
@@ -539,10 +531,13 @@
 | `rust/crates/openjarvis-security/src/audit.rs` | `5a31294945e1269c6ac5804b465fc6531267159a22c914f154afc9fdb7b9bff6` |
 | `rust/crates/openjarvis-security/src/capabilities.rs` | `7eeaadc91ecb429e1bdf24eed3235ce416c62b1cfb31df74c1545d429977324a` |
 | `rust/crates/openjarvis-security/src/file_policy.rs` | `381083c43b80394c3adae19c25e69a7c9f9f7d007c10660701998642945b13fe` |
+| `rust/crates/openjarvis-security/src/guardrails.rs` | `c53b479fc74b2cdfa07aaa6b17f196fdae4d5002ade30dde25874786a7bc480a` |
 | `rust/crates/openjarvis-security/src/injection.rs` | `324baab3703f5d34c2cd89b8bd3b24973a49b67c258993b674b3641e49b39989` |
 | `rust/crates/openjarvis-security/src/lib.rs` | `7a7b75278d1242d8bd06dc1d2d02c0fc4a2a9dc61df5108d5c9fd8a877620a86` |
 | `rust/crates/openjarvis-security/src/rate_limiter.rs` | `bd7dbb189326c8a8d50cd8cf1842ea9846f0a7a78479300fc2c0b71bf728f5af` |
+| `rust/crates/openjarvis-security/src/scanner.rs` | `8077bddc2e4476f5cffd1fa1eb61ecc66341049682f2e0d224248db774386f04` |
 | `rust/crates/openjarvis-security/src/ssrf.rs` | `5ce1ca08c53459cdd12113db2e9e094495585663cdb8ab0a7ed5dbcda32c3044` |
+| `rust/crates/openjarvis-security/src/taint.rs` | `973b6a45c35894a73d1b9e71609c291d611b2b21833aa559ef1e3af246ecbc31` |
 | `rust/crates/openjarvis-security/src/types.rs` | `bec1c79e5fda69ba9f91b94d4e99cb2b2acbb73776de8ce1628db513f36ca568` |
 | `rust/crates/openjarvis-security/tests/url_origin.rs` | `c85395a72d60d047ebc3d883f50955e205f7bc896a24e14df2d82dfef109e7d7` |
 | `rust/crates/openjarvis-sessions/Cargo.toml` | `3685f199416e55123154266a2f4d7a4d6a176a1ae497f7589fb852a5ad5da1c1` |

@@ -1,16 +1,18 @@
 # Publication Exclusions
 
-Total excluded entries: **50**
+Total excluded entries: **49**
+
+Note: Production Rust security modules (`guardrails.rs`, `scanner.rs`, `taint.rs`) and `docs/user-guide/security.md` were **restored** after confirming they contain only synthetic examples and regex rules.
+
+## Secret Scan Scope & Limitations
+- Scanned all text files under 2 MiB in the staging tree for `ghp_/gho_/ghu_/ghs_/ghr_`, `sk-`, `xox*-`, `AIza*`, and PEM private key headers.
+- Limitations: Regex scanning detects pattern-matched credentials only and cannot prove absence of arbitrary unformatted secrets; synthetic test patterns inside security scanners (`scanner.rs`, `taint.rs`, `guardrails.rs`, `test_*.py`) are expected.
 
 | Path / Pattern | Reason |
 |---|---|
 | `.git/` | excluded directory (cache/venv/build/vault/git) |
-| `docs/user-guide/security.md` | potential embedded credential |
 | `frontend/node_modules/` | excluded directory (cache/venv/build/vault/git) |
 | `frontend/src-tauri/target/` | excluded directory (cache/venv/build/vault/git) |
-| `rust/crates/openjarvis-security/src/guardrails.rs` | potential embedded credential |
-| `rust/crates/openjarvis-security/src/scanner.rs` | potential embedded credential |
-| `rust/crates/openjarvis-security/src/taint.rs` | potential embedded credential |
 | `src/openjarvis/__pycache__/` | excluded directory (cache/venv/build/vault/git) |
 | `src/openjarvis/agents/__pycache__/` | excluded directory (cache/venv/build/vault/git) |
 | `src/openjarvis/agents/hybrid/__pycache__/` | excluded directory (cache/venv/build/vault/git) |
@@ -54,3 +56,6 @@ Total excluded entries: **50**
 | `tests/skills/__pycache__/` | excluded directory (cache/venv/build/vault/git) |
 | `tests/speech/__pycache__/` | excluded directory (cache/venv/build/vault/git) |
 | `tests/vision/__pycache__/` | excluded directory (cache/venv/build/vault/git) |
+| `.github/workflows/` | upstream GitHub publishing/deployment/Dependabot automation removed for archival review repo |
+| `.github/dependabot.yml` | upstream GitHub publishing/deployment/Dependabot automation removed for archival review repo |
+| `.github/clone-stats/` | upstream GitHub publishing/deployment/Dependabot automation removed for archival review repo |

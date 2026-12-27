@@ -2,9 +2,9 @@
 
 - **Source Branch:** `stage3/local-only-security`
 - **Source HEAD:** `4981b5108a8a2f6cc20c6aedbf74cccfc0a1eb87`
-- **Snapshot Updated (UTC):** `2026-12-27T07:05:21.443861+00:00`
-- **Total Published Files:** `2376` (including `REVIEW_MANIFEST.md`)
-- **SHA-256 Checksum Count:** `2375` (`REVIEW_MANIFEST.md` is excluded from its own checksum table to avoid self-referential circularity; all other `2375` files are checksummed)
+- **Snapshot Updated (UTC):** `2026-12-27T07:07:19.851320+00:00`
+- **Total Published Files:** `2374` (including `REVIEW_MANIFEST.md`)
+- **SHA-256 Checksum Count:** `2373` (`REVIEW_MANIFEST.md` is excluded from its own checksum table to avoid self-referential circularity; all other `2373` files are checksummed)
 - **Missing Rust Modules:** `0`
 
 ## SHA-256 Checksums
@@ -67,7 +67,6 @@
 | `deploy/windows/README.md` | `877a1a406f603078cf092227989d4d86b148cc444f54f0ee733b2d11c5172d82` |
 | `deploy/windows/install.ps1` | `7b42b91086e4e1eeea11bf686fb323ce5a3ae63c6e2663ff18c1ae97d4b14718` |
 | `deploy/windows/jarvis-service.ps1` | `eb0a2121eda604c5bbfb176cbd36031e2a9c5ac9c87096312359b9591e7488e1` |
-| `desktop/src-tauri/binaries/ollama-aarch64-apple-darwin` | `6f632c7a6e46cab5cb22a271bc451cc0baaf68fc3647fa58134dd463fc260b3a` |
 | `desktop/src-tauri/src/overlay.html` | `eeaea39805ef4acce0359722d53f5a971d15757116b6d1e3906c7de8fdeefd91` |
 | `docs/LUCUS_1_0_KNOWN_LIMITATIONS.md` | `851f9ac09e92317c94c722cbccf63a90e4f40aa13e1ac36027d958f0fa93390c` |
 | `docs/LUCUS_1_0_RELEASE_MANIFEST.md` | `fed0c1b743c4610ef29a06b31bdc102c9a5de5942ee00e9894c8276a7f55e9bd` |
@@ -434,7 +433,6 @@
 | `frontend/src/types/index.ts` | `45e499e92306e7387ab99b2ee52f89fe18a63dd3f8bc8d33b7325582bf24e242` |
 | `frontend/src/vite-env.d.ts` | `a42deafd47b05d0477c4b895e3b71d14d261fb95488fa136991af95119be8541` |
 | `frontend/tsconfig.json` | `73f658846f0beac3ddbbb34102133ff4a22a95e0fe0a204440572daf2ed7ad8a` |
-| `frontend/tsconfig.tsbuildinfo` | `646d77df0a7cf5e1e0eba733df37340a060d7e2cdc2803e2ffb85ba0bbeb939f` |
 | `frontend/vite.config.ts` | `e78968e9b7bf81ff06c108d3c235068bf8987e0012b0bd1b0761e295b54d3f50` |
 | `mkdocs.yml` | `bfc2850d485d939f3b9a5bca1ecdcd5385b498906cb44123ac0e451fa732869b` |
 | `pyproject.toml` | `0f1ec353670f2f07a85cd117c4d3e477786ec0e5dcd9421791c5049e1587e32b` |
